@@ -1,13 +1,15 @@
-# Ignore python cache
+# --- Custom Rules for this Project ---
+
+# Ignore the heavy dataset folder
+dataset/
+
+# Ignore the trained model (too big for GitHub)
+*.pth
+
+# Ignore Python cache
 __pycache__/
 *.pyc
 
-# Ignore large datasets (Optional: keep this if you want to upload images, remove if too big)
-# dataset/
-
-# Ignore VS Code settings
-.vscode/
-
-# Ignore virtual environments
-venv/
-env/
+# Ignore graphs and images (optional, if you want to keep the repo clean)
+*.png
+*.jpg
