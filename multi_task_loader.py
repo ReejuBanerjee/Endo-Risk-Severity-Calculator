@@ -14,7 +14,7 @@ class EndoDataset(Dataset):
         csv_path = os.path.join(root_dir, "metadata.csv")
         self.data = pd.read_csv(csv_path)
         
-        # 2. Check if the CSV is correct
+        # 2. Check if the 'mask_filename' column exists (This is the new column we added in fix_dataset.py)
         if 'mask_filename' not in self.data.columns:
             raise ValueError("Error: Your metadata.csv is old. Please run 'python fix_dataset.py' again.")
 
